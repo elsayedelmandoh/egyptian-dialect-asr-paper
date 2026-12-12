@@ -17,7 +17,7 @@
 
 The [original abstract](notebook.ipynb) described SpeechT5, MMS, PyDub, SpeechRecognition, more than 100 hours of Egyptian Arabic speech, and speaker diarization. The repository previously held the abstract, the [blank team proposal form](paper/ICMTC%202024%20_%20AIC.pdf), and the [competition rules and format](paper/info.pdf), but no audio, implementation, or results.
 
-This implementation is a separate experiment. It adapts [multilingual Whisper tiny](https://huggingface.co/openai/whisper-tiny) on the [MGB-3 Egyptian Arabic mirror](https://huggingface.co/datasets/MightyStudent/Egyptian-ASR-MGB-3). The 2024 rules prohibited fine-tuning an existing speech-to-text model, so this is neither a competition submission nor a reproduction of the original experiment. The [Hugging Face project page](https://huggingface.co/spaces/elsayedelmandoh/egyptian-dialect-asr-paper) is a placeholder, not a running transcription demo.
+This implementation is a separate experiment. It adapts [multilingual Whisper tiny](https://huggingface.co/openai/whisper-tiny) on the [MGB-3 Egyptian Arabic mirror](https://huggingface.co/datasets/MightyStudent/Egyptian-ASR-MGB-3). The 2024 rules prohibited fine-tuning an existing speech-to-text model, so this is neither a competition submission nor a reproduction of the original experiment. There is no hosted demo: the transcription runs locally with the commands below.
 
 ## Key Features
 
