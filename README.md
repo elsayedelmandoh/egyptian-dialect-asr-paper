@@ -1,5 +1,9 @@
 # Egyptian Dialect ASR
 
+## Demo
+
+Also on YouTube: [egyptian-dialect-asr - one clip transcribed and scored](https://youtu.be/YjWMFjoey0w).
+
 ## Table of Contents
 
 - [Overview](#overview)
