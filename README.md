@@ -66,6 +66,8 @@ The public mirror yielded **1,159 clips (8.01 hours)**: 929 train (6.42 h), 106 
 | Synthetic noise, 10 dB SNR | 100.00% | 124.21% | 70.69% | 73.31% |
 | Synthetic overlap and noise | 108.25% | 131.09% | 82.00% | 85.81% |
 
+Kaggle notebook: https://www.kaggle.com/code/elsayedelmandoh/egyptian-dialect-asr-whisper-finetune - it re-runs the fine-tuning on a random sample of the test programmes, so its WER and CER differ from the fixed 12-clip table above.
+
 On the clean held-out clips, the adapted model cut word error rate from 88.45% to 74.42% and character error rate from 50.83% to 45.52%, from 500 CPU steps of a tiny model.
 
 The two synthetic rows are the limit of that adaptation, not a second result. A small model, a short adaptation run and no clean-only control mean those two conditions test how far the adapted checkpoint carries to audio it was not adapted on, so they measure domain shift rather than a fair comparison of the two models.
