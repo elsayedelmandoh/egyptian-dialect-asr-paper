@@ -1,7 +1,5 @@
 # Egyptian Dialect ASR
 
-Weights & Biases: [egyptian-dialect-asr-whisper-finetune](https://forge.coreweave.com/wandb/elsayedelmandoh7/egyptian-dialect-asr-whisper-finetune) - the logged run.
-
 ## Demo
 
 Also on YouTube: [egyptian-dialect-asr - one clip transcribed and scored](https://youtu.be/YjWMFjoey0w).
@@ -79,6 +77,8 @@ Read them with the sample size in mind: 12 clips, so these are not estimates for
 ![WER and CER by test condition, and WER during training on a separate validation slice](docs/images/results.png)
 
 [Baseline metrics](docs/results/metrics_zero_shot.json) · [Adapted metrics](docs/results/metrics_finetuned_augmented.json) · [Test sample](docs/results/test_sample.json) · [Training log](docs/results/train_log.csv)
+
+Weights & Biases: [egyptian-dialect-asr-whisper-finetune](https://forge.coreweave.com/wandb/elsayedelmandoh7/egyptian-dialect-asr-whisper-finetune) - the logged run.
 
 ## Contributing
 
