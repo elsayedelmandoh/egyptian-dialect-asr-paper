@@ -1,5 +1,7 @@
 # Egyptian Dialect ASR
 
+Weights & Biases: [egyptian-dialect-asr-whisper-finetune](https://forge.coreweave.com/wandb/elsayedelmandoh7/egyptian-dialect-asr-whisper-finetune) - the logged run.
+
 ## Demo
 
 Also on YouTube: [egyptian-dialect-asr - one clip transcribed and scored](https://youtu.be/YjWMFjoey0w).
